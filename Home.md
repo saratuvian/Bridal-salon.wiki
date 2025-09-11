@@ -15,7 +15,7 @@
 
 [Use case diagram](https://github.com/saratuvian/Bridal-salon/wiki/Use-case-diagram)
 
-[Use Case Template](https://github.com/saratuvian/Bridal-salon/wiki/Use-Cases)
+[Use Case Template](https://github.com/saratuvian/Bridal-salon/wiki/Use-Case-Template)
 
 # מערכת ניהול לסלון כלות "הודיה"
 
