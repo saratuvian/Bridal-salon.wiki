@@ -13,6 +13,8 @@
 
 [System Architecture and Design](https://github.com/saratuvian/Bridal-salon/wiki/System-Architecture-and-Design)
 
+[Testing](https://github.com/saratuvian/Bridal-salon/wiki/Testing)
+
 [Sequence Diagrams](https://github.com/saratuvian/Bridal-salon/wiki/Sequence%E2%80%90Diagrams)
 
 [Use case diagram](https://github.com/saratuvian/Bridal-salon/wiki/Use-case-diagram)
