@@ -9,7 +9,7 @@
 
 [Risk assessments](https://github.com/saratuvian/Bridal-salon/wiki/Risk-assessments)
 
-[System Architecture and Design](https://github.com/sara-tuvian/Bridal-salon/wiki/System-Architecture-and-Design)
+[System Architecture and Design](https://github.com/saratuvian/Bridal-salon/wiki/System-Architecture-and-Design)
 
 [Sequence Diagrams](https://github.com/sara-tuvian/Bridal-salon/wiki/Sequence-Diagrams)
 
