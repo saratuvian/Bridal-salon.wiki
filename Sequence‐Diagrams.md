@@ -1,38 +1,37 @@
 ## Sequence Diagrams (in logical order)
 
 1. **Login System**  
-   <img width="445" src="C:\Users\sara tuvian\Desktop\פרוייקט הנדסת תוכנה\sequences\Login System - sequence diagram.png" />
-   ![Login System](C:\Users\sara tuvian\Desktop\פרוייקט הנדסת תוכנה\sequences\Login System - sequence diagram.png)
+   ![Login System](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Login%20System%20-%20sequence%20diagram.png)
 
 2. **Manage Users**  
-   ![Manage Users](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Manage Users - sequence diagram.png)
+   ![Manage Users](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Manage%20Users%20-%20sequence%20diagram.png)
 
 3. **Clock In or Clock Out Employee**  
-   ![Clock In or Clock Out Employee](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Clock In or Clock Out Employee - sequence diagram.png)
+   ![Clock In or Clock Out Employee](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Clock%20In%20or%20Clock%20Out%20Employee%20-%20sequence%20diagram.png)
 
 4. **Employee Books Appointment**  
-   ![Employee Books Appointment](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Employee Books Appointment - sequence diagram.png)
+   ![Employee Books Appointment](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Employee%20Books%20Appointment%20-%20sequence%20diagram.png)
 
 5. **Automatic Staff Notification**  
-   ![Automatic Staff Notification](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Automatic Staff Notification - sequence diagram.png)
+   ![Automatic Staff Notification](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Automatic%20Staff%20Notification%20-%20sequence%20diagram.png)
 
 6. **Manage Bride Profiles**  
-   ![Manage Bride Profiles](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Manage Bride Profiles - sequence diagram.png)
+   ![Manage Bride Profiles](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Manage%20Bride%20Profiles%20-%20sequence%20diagram.png)
 
 7. **Fill Measurement Form**  
-   ![Fill Measurement Form](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Fill Measurement Form - sequence diagram.png)
+   ![Fill Measurement Form](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Fill%20Measurement%20Form%20-%20sequence%20diagram.png)
 
 8. **Bride fills Measurement Form**  
-   ![Bride fills Measurement Form](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Bride fills Measurement Form - sequence diagram.png)
+   ![Bride fills Measurement Form](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Bride%20fills%20Measurement%20Form%20-%20sequence%20diagram.png)
 
 9. **Update Preparation Form**  
-   ![Update Preparation Form](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Update Preparation Form - sequence diagram.png)
+   ![Update Preparation Form](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Update%20Preparation%20Form%20-%20sequence%20diagram.png)
 
 10. **Track Payments**  
-   ![Track Payments](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Track Payments - sequence diagram.png)
+   ![Track Payments](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Track%20Payments%20-%20sequence%20diagram.png)
 
 11. **View Bride History**  
-   ![View Bride History](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/View Bride History - sequence diagram.png)
+   ![View Bride History](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/View%20Bride%20History%20-%20sequence%20diagram.png)
 
 12. **Admin generates Reports**  
    ![Admin generates Reports](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Admin%20generates%20Reports%20-%20sequence%20diagram.png)
