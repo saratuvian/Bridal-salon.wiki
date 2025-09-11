@@ -13,9 +13,9 @@
 
 [Sequence Diagrams](https://github.com/sara-tuvian/Bridal-salon/wiki/Sequence-Diagrams)
 
-[Use case diagram](https://github.com/sara-tuvian/Bridal-salon/wiki/UML-Diagrams)
+[Use case diagram](https://github.com/saratuvian/Bridal-salon/wiki/Use-case-diagram)
 
-[Use Case Template](https://github.com/sara-tuvian/Bridal-salon/wiki/Use-Cases)
+[Use Case Template](https://github.com/saratuvian/Bridal-salon/wiki/Use-Cases)
 
 # מערכת ניהול לסלון כלות "הודיה"
 
