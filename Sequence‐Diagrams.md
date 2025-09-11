@@ -1,7 +1,7 @@
 ## Sequence Diagrams (in logical order)
 
 1. **Login System**  
-   ![Login System](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Login System - sequence diagram.png)
+   ![Login System]("C:\Users\sara tuvian\Desktop\פרוייקט הנדסת תוכנה\sequences\Login System - sequence diagram.png")
 
 2. **Manage Users**  
    ![Manage Users](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Manage Users - sequence diagram.png)
