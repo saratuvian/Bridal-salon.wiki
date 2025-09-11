@@ -1,3 +1,4 @@
+<div dir="rtl">
 # מערכת ניהול לסלון כלות "הודיה"
 
 <img width="133" height="160" alt="image" src="https://github.com/user-attachments/assets/9e02af1c-97ba-4284-a810-c865f5d5914c" />
@@ -202,3 +203,4 @@
 
 ## תמיכה טכנית
 לכל שאלה או תקלה טכנית, ניתן לפנות לרועי כהן בטלפון: 050-3364644. 
+<\div>
