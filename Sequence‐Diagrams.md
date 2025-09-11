@@ -35,5 +35,5 @@
    ![View Bride History](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/View Bride History - sequence diagram.png)
 
 12. **Admin generates Reports**  
-   ![Admin generates Reports](C:/Users/sara tuvian/Desktop/פרוייקט הנדסת תוכנה/sequences/Admin generates Reports - sequence diagram.png)
+   ![Admin generates Reports](https://github.com/saratuvian/Bridal-salon/blob/main/public/images/sequences/Admin%20generates%20Reports%20-%20sequence%20diagram.png)
 
