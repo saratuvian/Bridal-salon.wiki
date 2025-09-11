@@ -5,7 +5,7 @@
 
 [ERD (Entity-Relationship Diagram)](https://github.com/saratuvian/Bridal-salon/wiki/ERD--(Entity%E2%80%90Relationship-Diagram))
 
-[Requirements](https://github.com/sara-tuvian/Bridal-salon/wiki/Functional-Requirements)
+[Requirements](https://github.com/saratuvian/Bridal-salon/wiki/Requirements)
 
 [Risk assessments](https://github.com/sara-tuvian/Bridal-salon/wiki/Risk-assessments)
 
