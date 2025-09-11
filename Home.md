@@ -1,21 +1,21 @@
 
 
 ## 📋 Table of Contents
-[Project Overview](https://github.com/Roei786/Bridal-salon/wiki/Project-Overview)
+[Project Overview](https://github.com/sara-tuvian/Bridal-salon/wiki/Project-Overview)
 
-[ERD (Entity-Relationship Diagram)](https://github.com/Roei786/Bridal-salon/wiki/ERD)
+[ERD (Entity-Relationship Diagram)](https://github.com/sara-tuvian/Bridal-salon/wiki/ERD)
 
-[Requirements](https://github.com/Roei786/Bridal-salon/wiki/Functional-Requirements)
+[Requirements](https://github.com/sara-tuvian/Bridal-salon/wiki/Functional-Requirements)
 
-[Risk assessments](https://github.com/Roei786/Bridal-salon/wiki/Risk-assessments)
+[Risk assessments](https://github.com/sara-tuvian/Bridal-salon/wiki/Risk-assessments)
 
-[System Architecture and Design](https://github.com/Roei786/Bridal-salon/wiki/System-Architecture-and-Design)
+[System Architecture and Design](https://github.com/sara-tuvian/Bridal-salon/wiki/System-Architecture-and-Design)
 
-[Sequence Diagrams](https://github.com/Roei786/Bridal-salon/wiki/Sequence-Diagrams)
+[Sequence Diagrams](https://github.com/sara-tuvian/Bridal-salon/wiki/Sequence-Diagrams)
 
-[Use case diagram](https://github.com/Roei786/Bridal-salon/wiki/UML-Diagrams)
+[Use case diagram](https://github.com/sara-tuvian/Bridal-salon/wiki/UML-Diagrams)
 
-[Use Case Temlate](https://github.com/Roei786/Bridal-salon/wiki/Use-Cases)
+[Use Case Template](https://github.com/sara-tuvian/Bridal-salon/wiki/Use-Cases)
 
 # מערכת ניהול לסלון כלות "הודיה"
 
