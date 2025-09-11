@@ -22,3 +22,17 @@
 [Use Case Template](https://github.com/saratuvian/Bridal-salon/wiki/Use-Case-Template)
 
 
+## 👰 Bride Management System - Overview
+
+This system is designed to help bridal salon staff manage brides, appointments, measurements, and gallery photos efficiently.
+
+### Key Features:
+- 📋 Manage Bride Profiles – track contact info, status, seamstress and notes.
+- 📅 Schedule and view appointments for each bride.
+- 📏 Fill and update measurement forms.
+- 🖼️ Upload "before" and "after" photos to the bride's profile.
+- 🔔 Send reminders and measurement forms via Email/SMS.
+- 📊 Filter and search by status or seamstress.
+
+You can access each bride’s profile for detailed editing, appointment tracking, and image management.
+
