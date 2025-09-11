@@ -3,7 +3,7 @@
 ## 📋 Table of Contents
 [Project Overview](https://github.com/sara-tuvian/Bridal-salon/wiki/Project-Overview)
 
-[ERD (Entity-Relationship Diagram)](https://github.com/sara-tuvian/Bridal-salon/wiki/ERD)
+[ERD (Entity-Relationship Diagram)](https://github.com/saratuvian/Bridal-salon/wiki/ERD--(Entity%E2%80%90Relationship-Diagram))
 
 [Requirements](https://github.com/sara-tuvian/Bridal-salon/wiki/Functional-Requirements)
 
