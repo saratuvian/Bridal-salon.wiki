@@ -1,6 +1,7 @@
 ## Sequence Diagrams (in logical order)
 
 1. **Login System**  
+   <img width="445" src="C:\Users\sara tuvian\Desktop\פרוייקט הנדסת תוכנה\sequences\Login System - sequence diagram.png" />
    ![Login System](C:\Users\sara tuvian\Desktop\פרוייקט הנדסת תוכנה\sequences\Login System - sequence diagram.png)
 
 2. **Manage Users**  
