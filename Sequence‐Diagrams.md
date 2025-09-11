@@ -1,4 +1,4 @@
-## 📋 Sequence Diagrams (in logical order)
+## 📋 Sequence Diagrams 
 
 ---
 
