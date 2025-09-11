@@ -11,7 +11,7 @@
 
 [System Architecture and Design](https://github.com/saratuvian/Bridal-salon/wiki/System-Architecture-and-Design)
 
-[Sequence Diagrams](https://github.com/sara-tuvian/Bridal-salon/wiki/Sequence-Diagrams)
+[Sequence Diagrams](https://github.com/saratuvian/Bridal-salon/wiki/Sequence%E2%80%90Diagrams)
 
 [Use case diagram](https://github.com/saratuvian/Bridal-salon/wiki/Use-case-diagram)
 
